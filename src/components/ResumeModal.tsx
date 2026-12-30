@@ -51,7 +51,7 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
 
           <div className="flex flex-wrap items-center gap-2">
             <a
-              href="/Nakka_Karthik_Resume.docx"
+              href={`${import.meta.env.BASE_URL}Nakka_Karthik_Resume.docx`}
               download="Nakka_Karthik_Resume.docx"
               className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/[0.06] px-4 py-2 text-xs font-medium uppercase tracking-wider text-[#D7E2EA] transition-colors hover:bg-white/[0.12]"
             >

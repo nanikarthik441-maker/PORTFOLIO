@@ -70,7 +70,7 @@ export function ContactFooterSection({ onOpenResume }: { onOpenResume: () => voi
               <span>View Resume</span>
             </button>
             <a
-              href="/Nakka_Karthik_Resume.docx"
+              href={`${import.meta.env.BASE_URL}Nakka_Karthik_Resume.docx`}
               download="Nakka_Karthik_Resume.docx"
               className="inline-flex shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-full border border-white/25 bg-white/[0.04] px-6 py-3 text-xs font-medium uppercase tracking-widest text-[#BBCCD7] transition-all duration-200 hover:border-white/50 hover:bg-white/[0.08] sm:px-7 sm:py-3.5 sm:text-sm md:py-4"
             >
