@@ -1,0 +1,131 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  background-color: #0c0c0c;
+  color: #d7e2ea;
+  font-family: 'Kanit', sans-serif;
+  min-height: 100%;
+  overflow-x: clip;
+}
+
+.hero-heading {
+  background: linear-gradient(180deg, #646973 0%, #bbccd7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.hero-heading-animated {
+  background: linear-gradient(
+    105deg,
+    #6c7482 0%,
+    #bbccd7 26%,
+    #f2f7fb 44%,
+    #d6b3f0 56%,
+    #bbccd7 72%,
+    #646973 100%
+  );
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  animation: hero-sheen 7.5s ease-in-out infinite;
+}
+
+@keyframes hero-sheen {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.contact-pill-btn {
+  background: linear-gradient(
+    123deg,
+    #18011f 7%,
+    #b600a8 37%,
+    #7621b0 72%,
+    #be4c00 100%
+  );
+  box-shadow:
+    0px 4px 4px rgba(181, 1, 167, 0.25),
+    4px 4px 12px #7721b1 inset;
+  outline: 2px solid #ffffff;
+  outline-offset: -3px;
+}
+
+.hero-centerpiece-orb {
+  background:
+    radial-gradient(
+      circle at 30% 24%,
+      rgba(220, 234, 245, 0.82) 0%,
+      rgba(187, 204, 215, 0.34) 18%,
+      rgba(118, 33, 176, 0.28) 42%,
+      rgba(24, 1, 31, 0.92) 72%,
+      rgba(12, 12, 12, 1) 100%
+    );
+  box-shadow:
+    inset -28px -36px 70px rgba(0, 0, 0, 0.9),
+    inset 14px 18px 40px rgba(255, 255, 255, 0.2),
+    0 24px 80px rgba(118, 33, 176, 0.22),
+    0 0 110px rgba(182, 0, 168, 0.14);
+}
+
+*:focus-visible {
+  outline: 2px solid #bbccd7;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hero-heading-animated {
+    animation: none;
+    background-position: 50% 50%;
+  }
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .resume-print-overlay,
+  .resume-print-overlay * {
+    visibility: visible;
+  }
+  .resume-print-overlay {
+    position: absolute !important;
+    inset: 0 !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+    display: block !important;
+    backdrop-filter: none !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .resume-print-sheet {
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    max-width: 100% !important;
+    padding: 12mm 14mm !important;
+  }
+}
